@@ -25,7 +25,7 @@ Estos proyectos están diseñados para demostrar **experiencia práctica en la c
 Este repositorio acompaña al curso **“DeepSeek R1 IA: 25 proyectos de IA para principiantes”** disponible en Udemy. En el curso se aprende a:
 
 - Instalar y configurar **DeepSeek AI** en tu máquina local.
-- Desarrollar aplicaciones de IA para **procesamiento de texto**, **chatbots**, **análisis de sentimientos** y más.
+- Desarrollar aplicaciones de IA para **procesamiento de texto**, **chatbots**, **análisis de datos** y más.
 - Crear herramientas de automatización y asistentes útiles sin necesidad de una conexión a la nube.
 - Aplicar conocimientos de **Python, gradio y APIs de IA** para construir proyectos reales.
 
