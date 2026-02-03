@@ -30,7 +30,7 @@ Clona el repositorio y prepara tu entorno:
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/usuario/proyecto.git
+git clone https://github.com/saandys/deepseek_R1_IA.git
 
 # Entrar al directorio
 cd Project1-Summarizer
@@ -83,8 +83,7 @@ Project1-Summarizer/
 │
 ├─ text_summarizer.py       # Código principal con la función summarize_text y la interfaz Gradio
 ├─ README.md                # Este archivo
-├─ requirements.txt         # Dependencias (opcional)
-└─ ...                      # Otros archivos relacionados
+└─ app.py                   # Crear un endpoint para el prompt
 ```
 ## 📌 Explicación del código principal
 
