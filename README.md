@@ -40,10 +40,10 @@ https://www.udemy.com/course/deepseek-r1-ia-25-proyectos-de-ia-para-principiante
 
 1. **Clona este repositorio**
    ```bash
-   git clone https://github.com/usuario/IA-Proyectos-Curso-Udemy.git
+   git clone https://github.com/saandys/deepseek_R1_IA.git
    ```
 
-2. **Instala dependencias necesarias**
+2. **Instala dependencias necesarias**  
 Asegúrate de tener Ollama, Python 3.8+ y pip, luego en cada proyecto instala librerías necesarias como requests, gradio, etc.
 También necesitarás descargarte el modelo que utilizarás, en mi caso he utilizado `deepseek-r1` y `deeseek-r1:1.5b`
 
